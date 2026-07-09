@@ -1,7 +1,34 @@
 <!doctype html>
-<html>
+<html lang="en">
   <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="description"
+      content="Simple frontend to share interesting and useful links with others"
+    />
+    <title>Share Bookmarks</title>
     <script type="module" src="script.js"></script>
   </head>
-  <body></body>
+  <body>
+    <header>
+      <h1>Shared Bookmarks</h1>
+    </header>
+    <section id="user-dropdown">
+      <label for="user-select">Choose a user</label>
+      <select name="users" id="user-select">
+        <option value="">-- Please choose an option --</option>
+        <option value="user-1">User 1</option>
+        <option value="user-2">User 2</option>
+        <option value="user-3">User 3</option>
+        <option value="user-4">User 4</option>
+        <option value="user-5">User 5</option>
+      </select>
+    </section>
+
+    <section id="bookmarks-display"></section>
+    <footer>
+      created for <a href="https://codeyourfuture.io/">Code Your Future by</a>
+      <a href="https://github.com/bytesandroses">bytesandroses</a>
+    </footer>
+  </body>
 </html>
